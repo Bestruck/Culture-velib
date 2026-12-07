@@ -1,9 +1,9 @@
 # Charte — Culture Vélib
 
-> Client fictif, projet pédagogique. Nom, adresse, e-mails et SIRET sont inventés.
+> Projet pédagogique. Nom, adresse, e-mails et SIRET sont inventés.
 > Aucune affiliation avec Culture Vélo ni avec Vélib' Métropole.
 
-**Culture Vélib** est un magasin-atelier de vélos en bord de Loire, à Orléans (fictif : 8 quai du
+**Culture Vélib** est un magasin-atelier de vélos en bord de Loire, à Orléans (8 quai du
 Châtelet, 45000 Orléans). On y vend des vélos de ville, électriques, cargos et gravels, des
 équipements, et on y répare tout ce qui roule. La clientèle : les gens qui vont au travail à vélo,
 les familles, et ceux qui partent le week-end sur la Loire à Vélo ou en Sologne.

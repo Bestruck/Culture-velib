@@ -1,6 +1,6 @@
 # Licence — projet pédagogique
 
-**Culture Vélib** est un magasin-atelier **fictif** réalisé dans le cadre d’un projet étudiant
+**Culture Vélib** est un magasin-atelier réalisé dans le cadre d’un projet étudiant
 (IRIS, Mastère 1 — CMS, e-commerce & mobile).
 
 - Aucune affiliation avec Culture Vélo ni avec Vélib’ Métropole.

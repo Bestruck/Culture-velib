@@ -1,6 +1,6 @@
 # Culture Vélib — boutique WooCommerce
 
-Magasin-atelier de vélos **fictif** à Orléans : vélos de ville, électriques et cargos, accessoires,
+Magasin-atelier de vélos à Orléans : vélos de ville, électriques et cargos, accessoires,
 révisions. Projet B3.2 CMS, e-commerce & mobile — IRIS Mastère 1.
 
 **Groupe :** NOM Prénom 1 · NOM Prénom 2 · NOM Prénom 3
@@ -13,7 +13,7 @@ révisions. Projet B3.2 CMS, e-commerce & mobile — IRIS Mastère 1.
 | [`catalogue/`](catalogue/) | Les 14 produits (CSV) et la source de chaque photo |
 | [`api/`](api/boutique.postman_collection.json) | Collection Postman de la Store API |
 | [`scripts/`](scripts/) | Configuration, import des photos, sauvegarde, restauration |
-| [`docs/`](docs/) | Installation, checklist rendu, soutenance, sécurité |
+| [`docs/`](docs/) | Installation, checklist rendu, sécurité |
 | [`LICENCE.md`](LICENCE.md) | Cadre pédagogique et licences |
 | [`extension/`](extension/culture-velib-bandeau/culture-velib-bandeau.php), [`webhook/`](webhook/) | Bonus |
 
@@ -121,7 +121,7 @@ alternatif utilisé : [`catalogue/images/sources.csv`](catalogue/images/sources.
 |---|---|
 | TVA | Prix saisis **TTC**, taux standard France **20 %** appliqué aussi à la livraison. Pas de taux réduit : vélos, pièces et réparations relèvent du taux normal (le 5,5 % vise l'alimentaire et le livre). |
 | Livraison (zone France) | Colissimo domicile 7,90 € · point relais 4,90 € · **offerte dès 80 €** · retrait gratuit à l'atelier |
-| Paiement | Virement bancaire (coordonnées fictives) · carte bancaire **Stripe en mode test** |
+| Paiement | Virement bancaire · carte bancaire **Stripe en mode test** |
 | Code promo | `BIENVENUE10` : -10 %, dès 50 € d'achat, jusqu'au 31/12/2026, une fois par client, hors articles déjà soldés |
 | Pages légales | Mentions légales, CGV, politique de confidentialité ([`contenu/pages/`](contenu/pages/)) ; CGV reliées à WooCommerce, case à cocher obligatoire dans le bloc Validation de commande |
 

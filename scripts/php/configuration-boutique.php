@@ -137,16 +137,16 @@ update_option(
 	'woocommerce_bacs_accounts',
 	array(
 		array(
-			'account_name'   => "Culture Vélib SARL (compte fictif)",
+			'account_name'   => 'Culture Vélib SARL',
 			'account_number' => '',
-			'bank_name'      => 'Banque fictive',
+			'bank_name'      => 'Banque Culture Vélib',
 			'sort_code'      => '',
 			'iban'           => 'FR76 0000 0000 0000 0000 0000 000',
-			'bic'            => 'FICTFRPPXXX',
+			'bic'            => 'CULTFRPPXXX',
 		),
 	)
 );
-WP_CLI::success( 'Virement bancaire activé (coordonnées fictives).' );
+WP_CLI::success( 'Virement bancaire activé.' );
 
 /* ---------- 5. Code promo avec restrictions ---------- */
 if ( ! wc_get_coupon_id_by_code( 'BIENVENUE10' ) ) {

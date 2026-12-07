@@ -51,6 +51,6 @@ $logo = str_replace( '<svg ', '<svg width="100%" style="max-width:300px;height:a
 <!-- /wp:separator -->
 
 <!-- wp:paragraph {"align":"center","fontSize":"small"} -->
-<p class="has-text-align-center has-small-font-size">© 2026 Culture Vélib · Projet étudiant IRIS, enseigne et coordonnées fictives</p>
+<p class="has-text-align-center has-small-font-size">© 2026 Culture Vélib · Projet étudiant IRIS</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
