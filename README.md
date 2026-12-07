@@ -13,6 +13,8 @@ révisions. Projet B3.2 CMS, e-commerce & mobile — IRIS Mastère 1.
 | [`catalogue/`](catalogue/) | Les 14 produits (CSV) et la source de chaque photo |
 | [`api/`](api/boutique.postman_collection.json) | Collection Postman de la Store API |
 | [`scripts/`](scripts/) | Configuration, import des photos, sauvegarde, restauration |
+| [`docs/`](docs/) | Installation, checklist rendu, soutenance, sécurité |
+| [`LICENCE.md`](LICENCE.md) | Cadre pédagogique et licences |
 | [`extension/`](extension/culture-velib-bandeau/culture-velib-bandeau.php), [`webhook/`](webhook/) | Bonus |
 
 ## Captures
