@@ -26,6 +26,7 @@ reessayer $WP language plugin install woocommerce fr_FR
 
 $WP eval-file "$PROJET/scripts/php/configuration-boutique.php" "$PROJET"
 $WP eval-file "$PROJET/scripts/php/import-catalogue.php" "$PROJET"
+$WP plugin activate culture-velib-carte-test || true   # paiement de test de l'application
 
 echo
 echo "Reste à faire :"

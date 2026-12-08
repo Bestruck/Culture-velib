@@ -25,6 +25,7 @@ services:
     ports:
       - "${WP_PORT:-8080}:80"
     environment: &wp_env
+      WP_ENVIRONMENT_TYPE: local   # la carte de test n'est proposée qu'en local
       WORDPRESS_DB_HOST: db
       WORDPRESS_DB_NAME: ${MYSQL_DATABASE}
       WORDPRESS_DB_USER: ${MYSQL_USER}
@@ -33,6 +34,7 @@ services:
       - wp_data:/var/www/html
       - ./theme/culture-velib:/var/www/html/wp-content/themes/culture-velib
       - ./extension/culture-velib-bandeau:/var/www/html/wp-content/plugins/culture-velib-bandeau
+      - ./extension/culture-velib-carte-test:/var/www/html/wp-content/plugins/culture-velib-carte-test
       - ./webhook/autoriser-hote-docker.php:/var/www/html/wp-content/mu-plugins/autoriser-hote-docker.php:ro
 
   cli:
@@ -49,6 +51,7 @@ services:
       - wp_data:/var/www/html
       - ./theme/culture-velib:/var/www/html/wp-content/themes/culture-velib
       - ./extension/culture-velib-bandeau:/var/www/html/wp-content/plugins/culture-velib-bandeau
+      - ./extension/culture-velib-carte-test:/var/www/html/wp-content/plugins/culture-velib-carte-test
       - ./webhook/autoriser-hote-docker.php:/var/www/html/wp-content/mu-plugins/autoriser-hote-docker.php:ro
       - ./sauvegardes:/sauvegardes
       - ./:/projet:ro
