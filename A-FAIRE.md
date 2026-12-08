@@ -30,6 +30,10 @@ Il reste ce qui se fait à la souris, et ce qui doit venir de vous.
 - [ ] Commande complète avec `BIENVENUE10`, e-mail dans Mailpit. Captures.
 - [ ] Lancer la collection Postman sur Local (`baseUrl` = `http://boutique.local`).
 
+## Application mobile (bonus)
+- [x] Application Flutter branchée sur la boutique, testée dans l'émulateur d'Android Studio.
+- [ ] Installer BlueStacks, y glisser `mobile/culture-velib.apk` (voir `mobile/README.md`).
+
 ## Semaine 4 (30/11–6/12) — sauvegarde et rendu
 - [ ] UpdraftPlus : une sauvegarde, compléter le paragraphe du README.
 - [ ] `bash scripts/sauvegarde.sh` depuis Local, déplacer les deux fichiers dans `sauvegardes/demo/`,

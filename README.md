@@ -241,5 +241,13 @@ dépend que de WP-CLI et de la ligne de commande.
   autorise **uniquement** `host.docker.internal:4000`, en développement. Les livraisons passent par
   l'Action Scheduler ; dans Docker, WP-Cron ne se déclenche pas tout seul :
   `docker compose run --rm cli wp action-scheduler run`.
-- **Application Flutter** : *[à faire si le temps le permet]*.
+- **Application Flutter** : [`mobile/`](mobile/README.md), l'application du projet précédent rebranchée
+  sur WooCommerce. Catalogue, déclinaisons, panier, code promo, livraison et paiement de test passent
+  par la Store API, sans clé secrète. L'adresse de la boutique se règle dans
+  [`config.dart`](mobile/lib/config.dart).
+
+  | Accueil | Paiement | Commande |
+  |---|---|---|
+  | ![Accueil de l'application](captures/application-accueil.png) | ![Paiement de test](captures/application-paiement.png) | ![Commande confirmée](captures/application-commande.png) |
+
 - **Mise en ligne** : *[adresse HTTPS, coupée après la soutenance]*.
